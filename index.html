@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajid Ali | Full Stack Developer & AI Automation Engineer</title>
+    <meta name="description" content="Portfolio of Sajid Ali, Full Stack Developer & AI Automation Engineer specializing in PHP, Laravel, MySQL, Python, n8n, AI Agents, and ZATCA E-Invoicing.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- Custom Glassmorphism Theme CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- ======================================================================
+         Floating Navigation Bar
+         ====================================================================== -->
+    <header class="site-header">
+        <div class="nav-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="brand-wrapper text-decoration-none">
+                <div class="brand-logo-badge">S</div>
+                <div class="brand-text">
+                    <h4 data-bind="name">Sajid Ali</h4>
+                    
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="nav-menu-wrapper">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#skills">Technologies</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="nav-actions">
+                <a href="#contact" class="btn-nav-talk text-decoration-none">
+                    <span>Let's Talk</span>
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+                <button class="mobile-toggle" aria-label="Toggle navigation">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container-fluid px-lg-5 px-3">
+        <div class="container" style="max-width: 1180px;">
+
+            <!-- ==================================================================
+                 Hero Section
+                 ================================================================== -->
+            <section id="home" class="hero-section">
+                <div class="row align-items-center">
+                    <!-- Left Hero Column -->
+                    <div class="col-lg-6 hero-left">
+                        <span class="hero-badge">HELLO, I'M</span>
+                        <h1 class="hero-title" data-bind="name">Sajid Ali</h1>
+                        <h2 class="hero-subtitle text-gradient" data-bind="title">Full Stack Developer &amp; AI Automation Engineer</h2>
+                        <p class="hero-description" data-bind="shortBio">
+                            I craft scalable enterprise web applications, robust ERP/POS systems, and autonomous AI automation pipelines with high performance and seamless integrations.
+                        </p>
+                        
+                        <div class="hero-cta-group">
+                            <a href="#work" class="btn-dark-pill text-decoration-none">
+                                <span>View My Work</span>
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                            <a href="#contact" class="btn-glass-pill text-decoration-none">
+                                <span>Download CV</span>
+                                <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Trusted Tech Ecosystem -->
+                        <div class="hero-trusted">
+                            <div class="hero-trusted-title">Core Technologies &amp; Frameworks</div>
+                            <div class="trusted-logos-strip">
+                                <div class="trusted-item"><i class="fab fa-laravel text-danger"></i> Laravel</div>
+                                <div class="trusted-item"><i class="fab fa-php text-primary"></i> PHP</div>
+                                <div class="trusted-item"><i class="fas fa-database text-info"></i> MySQL</div>
+                                <div class="trusted-item"><i class="fab fa-python text-warning"></i> Python</div>
+                                <div class="trusted-item"><i class="fas fa-network-wired text-primary"></i> n8n</div>
+                                <div class="trusted-item"><i class="fab fa-docker text-primary"></i> Docker</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Column: Portrait & Floating Badges -->
+                    <div class="col-lg-6 mt-5 mt-lg-0">
+                        <div class="hero-portrait-wrapper">
+                            <!-- Curved Glass Photo Frame -->
+                            <div class="hero-glass-frame">
+                                <img src="assets/images/developer-portrait.png" 
+                                     onerror="this.src='assets/images/developer-avatar.svg'" 
+                                     alt="Sajid Ali - Full Stack Developer" 
+                                     class="hero-portrait-img">
+                            </div>
+
+                            <!-- Floating Glass Card: Experience (Top Right) -->
+                            <div class="floating-stat-card-top">
+                                <div class="stat-num" data-bind="experienceYears">8+</div>
+                                <div class="stat-lbl">Years of<br>Experience</div>
+                            </div>
+
+                            <!-- Floating Glass Card: Impact (Bottom Right) -->
+                            <div class="floating-stat-card-bottom">
+                                <div class="stat-lbl">System Performance</div>
+                                <div class="stat-num">+180% Boost</div>
+                                <!-- Glowing SVG Sparkline Chart -->
+                                <svg class="sparkline-svg" viewBox="0 0 110 30" fill="none">
+                                    <defs>
+                                        <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#818cf8" />
+                                            <stop offset="100%" stop-color="#6366f1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M 5 24 Q 25 22, 40 16 T 70 12 T 95 6 T 105 4" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" fill="none" />
+                                    <circle cx="105" cy="4" r="3.5" fill="#6366f1" />
+                                </svg>
+                            </div>
+
+                            <!-- Floating 3D Sparkle Orb -->
+                            <img src="assets/images/sparkle-sphere.svg" alt="Sparkle Element" class="floating-sparkle-orb">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 About Me Section
+                 ================================================================== -->
+            <section id="about" class="about-section" data-aos="fade-up">
+                <div class="glass-container">
+                    <div class="about-card-inner">
+                        <div class="about-left-col">
+                            <span class="section-tag">ABOUT ME</span>
+                            <h3 class="about-title">Designing with Precision, Building with Purpose</h3>
+                            
+                            <div class="about-stats-row">
+                                <div class="about-stat-box">
+                                    <i class="bi bi-briefcase"></i>
+                                    <div class="box-num" data-bind="experienceYears">8+</div>
+                                    <div class="box-lbl">Years Experience</div>
+                                </div>
+                                <div class="about-stat-box">
+                                    <i class="bi bi-layers"></i>
+                                    <div class="box-num" data-bind="projectsCount">40+</div>
+                                    <div class="box-lbl">Projects Delivered</div>
+                                </div>
+                                <div class="about-stat-box">
+                                    <i class="bi bi-people"></i>
+                                    <div class="box-num" data-bind="clientsCount">25+</div>
+                                    <div class="box-lbl">Happy Clients</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-right-col">
+                            <p class="about-bio-text">
+                                I am a dedicated Full Stack Developer &amp; AI Automation Engineer specializing in architecting resilient backend systems, custom ERPs, and automated intelligence pipelines. From ZATCA Phase 2 cryptographic e-invoicing compliance to autonomous multi-agent AI workflows, I transform intricate operational requirements into robust, high-performing software that powers enterprise growth.
+                            </p>
+                            <div>
+                                <a href="#work" class="btn-glass-pill text-decoration-none">
+                                    <span>More About My Work</span>
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 Services I Offer Section
+                 ================================================================== -->
+            <section id="services" class="services-section">
+                <div data-aos="fade-up">
+                    <span class="section-tag">WHAT I DO</span>
+                    <h3 class="section-title">Services I Offer</h3>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Service 1 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-card">
+                            <div>
+                                <div class="service-icon-box" style="background: rgba(99, 102, 241, 0.1); color: #6366f1;">
+                                    <i class="bi bi-laptop"></i>
+                                </div>
+                                <h4 class="service-title">Enterprise ERP &amp; POS</h4>
+                                <p class="service-desc">
+                                    Custom business management, multi-warehouse inventory, accounting, HRM payroll, and offline-first point of sale systems.
+                                </p>
+                            </div>
+                            <i class="bi bi-arrow-up-right service-arrow"></i>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-card">
+                            <div>
+                                <div class="service-icon-box" style="background: rgba(139, 92, 246, 0.1); color: #8b5cf6;">
+                                    <i class="bi bi-cpu"></i>
+                                </div>
+                                <h4 class="service-title">AI Agents &amp; Automation</h4>
+                                <p class="service-desc">
+                                    Autonomous multi-agent workflows using n8n and Python, document OCR parsing, automated CRM sync, and LLM integrations.
+                                </p>
+                            </div>
+                            <i class="bi bi-arrow-up-right service-arrow"></i>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-card">
+                            <div>
+                                <div class="service-icon-box" style="background: rgba(6, 182, 212, 0.1); color: #06b6d4;">
+                                    <i class="bi bi-shield-check"></i>
+                                </div>
+                                <h4 class="service-title">REST APIs &amp; ZATCA</h4>
+                                <p class="service-desc">
+                                    High-throughput RESTful APIs, payment gateways (Stripe, HyperPay), and compliant Saudi ZATCA Phase 2 cryptographic e-invoicing.
+                                </p>
+                            </div>
+                            <i class="bi bi-arrow-up-right service-arrow"></i>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="service-card">
+                            <div>
+                                <div class="service-icon-box" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6;">
+                                    <i class="bi bi-hdd-network"></i>
+                                </div>
+                                <h4 class="service-title">Cloud &amp; DevOps</h4>
+                                <p class="service-desc">
+                                    Containerization with Docker, CI/CD automated deployment pipelines, database optimization, and high-availability Linux servers.
+                                </p>
+                            </div>
+                            <i class="bi bi-arrow-up-right service-arrow"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 Technologies I Use Section
+                 ================================================================== -->
+            <section id="skills" class="technologies-section" data-aos="fade-up">
+                <span class="section-tag">TOOLS &amp; SKILLS</span>
+                <h3 class="section-title">Technologies I Use</h3>
+
+                <div class="tech-dock-container position-relative">
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #777bb4;"><i class="fab fa-php"></i></div>
+                            <span class="tech-name">PHP</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #ff2d20;"><i class="fab fa-laravel"></i></div>
+                            <span class="tech-name">Laravel</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #ee4326;"><i class="fas fa-fire"></i></div>
+                            <span class="tech-name">CodeIgniter</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #00758f;"><i class="fas fa-database"></i></div>
+                            <span class="tech-name">MySQL</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #3776ab;"><i class="fab fa-python"></i></div>
+                            <span class="tech-name">Python</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #ea4b71;"><i class="fas fa-network-wired"></i></div>
+                            <span class="tech-name">n8n</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #8b5cf6;"><i class="fas fa-robot"></i></div>
+                            <span class="tech-name">AI Agents</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #06b6d4;"><i class="fas fa-plug"></i></div>
+                            <span class="tech-name">REST APIs</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #f7df1e;"><i class="fab fa-js-square"></i></div>
+                            <span class="tech-name">JavaScript</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #0769ad;"><i class="fas fa-code"></i></div>
+                            <span class="tech-name">jQuery</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #7952b3;"><i class="fab fa-bootstrap"></i></div>
+                            <span class="tech-name">Bootstrap</span>
+                        </div>
+                        <div class="tech-card">
+                            <div class="tech-icon-wrap" style="color: #2496ed;"><i class="fab fa-docker"></i></div>
+                            <span class="tech-name">Docker</span>
+                        </div>
+                    </div>
+
+                    <!-- Ambient Floating Bubble decoration -->
+                    <img src="assets/images/iridescent-sphere.svg" alt="Iridescent Orb" class="floating-ambient-sphere">
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 Selected Work (Featured Projects) Section
+                 ================================================================== -->
+            <section id="work" class="projects-section">
+                <div class="projects-header-row" data-aos="fade-up">
+                    <div>
+                        <span class="section-tag">FEATURED PROJECTS</span>
+                        <h3 class="section-title mb-0">Selected Work</h3>
+                    </div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="project-filters" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="All">All Projects</button>
+                    <button class="filter-btn" data-filter="Full Stack & ERP">Full Stack &amp; ERP</button>
+                    <button class="filter-btn" data-filter="AI & Automation">AI &amp; Automation</button>
+                </div>
+
+                <!-- Dynamic Projects Grid (Populated from localStorage & IndexedDB) -->
+                <div class="row g-4" id="projectsGrid">
+                    <!-- Dynamic project cards injected by assets/js/main.js -->
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 Development Process Section
+                 ================================================================== -->
+            <section id="process" class="process-section" data-aos="fade-up">
+                <span class="section-tag">MY PROCESS</span>
+                <h3 class="section-title">Design &amp; Development Process</h3>
+
+                <div class="process-grid">
+                    <!-- Step 01 -->
+                    <div class="process-card">
+                        <div class="process-top-row">
+                            <div class="process-icon-box"><i class="bi bi-search"></i></div>
+                            <span class="process-num">01</span>
+                        </div>
+                        <h4 class="process-title">Discover</h4>
+                        <p class="process-desc">Comprehensive requirements analysis, system architecture scoping, and tech stack alignment.</p>
+                    </div>
+
+                    <!-- Step 02 -->
+                    <div class="process-card">
+                        <div class="process-top-row">
+                            <div class="process-icon-box"><i class="bi bi-diagram-3"></i></div>
+                            <span class="process-num">02</span>
+                        </div>
+                        <h4 class="process-title">Define</h4>
+                        <p class="process-desc">Relational database schemas, API specs, security protocols, and automation event triggers.</p>
+                    </div>
+
+                    <!-- Step 03 -->
+                    <div class="process-card">
+                        <div class="process-top-row">
+                            <div class="process-icon-box"><i class="bi bi-code-slash"></i></div>
+                            <span class="process-num">03</span>
+                        </div>
+                        <h4 class="process-title">Develop</h4>
+                        <p class="process-desc">Clean, testable Laravel and Python code, intuitive UI views, and resilient n8n orchestration.</p>
+                    </div>
+
+                    <!-- Step 04 -->
+                    <div class="process-card">
+                        <div class="process-top-row">
+                            <div class="process-icon-box"><i class="bi bi-shield-check"></i></div>
+                            <span class="process-num">04</span>
+                        </div>
+                        <h4 class="process-title">Test &amp; Refine</h4>
+                        <p class="process-desc">Unit testing, compliance verification, load testing under peak loads, and edge-case handling.</p>
+                    </div>
+
+                    <!-- Step 05 -->
+                    <div class="process-card">
+                        <div class="process-top-row">
+                            <div class="process-icon-box"><i class="bi bi-rocket-takeoff"></i></div>
+                            <span class="process-num">05</span>
+                        </div>
+                        <h4 class="process-title">Deploy &amp; Scale</h4>
+                        <p class="process-desc">Dockerized production deployment, CI/CD automated pipelines, monitoring, and seamless handover.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 Testimonials Section
+                 ================================================================== -->
+            <section id="testimonials" class="testimonials-section" data-aos="fade-up">
+                <div class="testimonials-header-row">
+                    <div>
+                        <span class="section-tag">TESTIMONIALS</span>
+                        <h3 class="section-title mb-0">What Clients Say</h3>
+                    </div>
+                    <div class="testimonial-arrows">
+                        <button class="arrow-btn testimonial-prev" aria-label="Previous Testimonial"><i class="bi bi-chevron-left"></i></button>
+                        <button class="arrow-btn testimonial-next" aria-label="Next Testimonial"><i class="bi bi-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Swiper Slider Container -->
+                <div class="swiper testimonials-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div>
+                                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                                    <p class="testimonial-text">
+                                        "Sajid delivered our ZATCA Phase 2 ERP integration flawlessly. His mastery of both Laravel backend architecture and complex cryptographic compliance made our rollout completely smooth."
+                                    </p>
+                                </div>
+                                <div class="testimonial-user">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80" alt="Sheikh Faisal Al-Mutairi" class="testimonial-avatar">
+                                    <div class="testimonial-info">
+                                        <h5>Sheikh Faisal Al-Mutairi</h5>
+                                        <span>Director, Al-Khan Commercial Group</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div>
+                                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                                    <p class="testimonial-text">
+                                        "The fleet management system Sajid built revolutionized our vehicle rental operations. He understood our exact business pain points, eliminated double bookings, and automated our billing effortlessly."
+                                    </p>
+                                </div>
+                                <div class="testimonial-user">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80" alt="Tariq Mansour" class="testimonial-avatar">
+                                    <div class="testimonial-info">
+                                        <h5>Tariq Mansour</h5>
+                                        <span>COO, Apex Wheels Fleet Services</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div>
+                                    <i class="bi bi-quote testimonial-quote-icon"></i>
+                                    <p class="testimonial-text">
+                                        "Working with Sajid on our AI document processing and n8n pipelines was a game changer. His autonomous workflows cut our shipping paperwork time by 90%. Exceptional engineering quality!"
+                                    </p>
+                                </div>
+                                <div class="testimonial-user">
+                                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80" alt="Eng. Sarah Al-Otaibi" class="testimonial-avatar">
+                                    <div class="testimonial-info">
+                                        <h5>Eng. Sarah Al-Otaibi</h5>
+                                        <span>Head of Operations, Gulf Direct Logistics</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4"><button type="button" class="btn-glass-pill" data-bs-toggle="modal" data-bs-target="#reviewModal"><span>Share your experience</span><i class="bi bi-star ms-2"></i></button></div>
+            </section>
+
+            <!-- ==================================================================
+                 Contact / Let's Connect Section
+                 ================================================================== -->
+            <section id="contact" class="contact-section" data-aos="fade-up">
+                <div class="contact-showcase">
+                    <div class="contact-info-panel">
+                        <span class="section-tag">LET'S CONNECT</span>
+                        <h3 class="contact-headline">Have a project in mind?</h3>
+                        <p class="contact-intro">Share a little about it and I’ll get back to you. You can also reach me directly:</p>
+                        <a class="contact-detail" data-contact-whatsapp href="#" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-detail-icon whatsapp-icon"><i class="bi bi-whatsapp"></i></span>
+                            <span><small>WhatsApp</small><strong data-bind="phone">+966 50 123 4567</strong></span><i class="bi bi-arrow-up-right contact-detail-arrow"></i>
+                        </a>
+                        <a class="contact-detail" data-setting-link="linkedinUrl" href="https://www.linkedin.com/in/sajid-ali-webdev/" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-detail-icon linkedin-icon"><i class="bi bi-linkedin"></i></span>
+                            <span><small>LinkedIn</small><strong>Connect with me</strong></span><i class="bi bi-arrow-up-right contact-detail-arrow"></i>
+                        </a>
+                        <a class="contact-detail" data-bind="email"  href="mailto:sajid.ali.dev@outlook.com">
+                            <span class="contact-detail-icon email-icon"><i class="bi bi-envelope"></i></span>
+                            <span><small>Email</small><strong>sajid.ali.dev@outlook.com</strong></span><i class="bi bi-arrow-up-right contact-detail-arrow"></i>
+                        </a>
+                    </div>
+                    <div class="contact-form-card">
+                        <div class="contact-form-heading"><span class="section-tag">PROJECT INQUIRY</span><h4>Tell me what you have in mind</h4><p>Your message will open in WhatsApp, ready for you to send.</p></div>
+                        <form id="contactForm">
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6"><label class="small fw-semibold mb-1" for="contactName">Your name</label><input id="contactName" name="name" type="text" class="form-control-glass" placeholder="Your name" autocomplete="name" required></div>
+                                <div class="col-md-6"><label class="small fw-semibold mb-1" for="contactEmail">Email (optional)</label><input id="contactEmail" name="email" type="email" class="form-control-glass" placeholder="you@example.com" autocomplete="email"></div>
+                            </div>
+                            <div class="mb-3"><label class="small fw-semibold mb-1" for="contactType">What can I help with?</label><select id="contactType" name="project" class="form-control-glass"><option>Web application</option><option>ERP / POS system</option><option>AI &amp; workflow automation</option><option>API integration</option><option>Other</option></select></div>
+                            <div class="mb-3"><label class="small fw-semibold mb-1" for="contactMessage">Your message</label><textarea id="contactMessage" name="message" rows="4" class="form-control-glass" placeholder="A few details about your idea…" required></textarea></div>
+                            <button type="submit" class="btn-dark-pill w-100 justify-content-center"><span>Continue to WhatsApp</span><i class="bi bi-whatsapp ms-2"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="reviewModalTitle" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered"><div class="modal-content whatsapp-modal">
+                    <div class="modal-header border-0 pb-0"><div><span class="section-tag">CLIENT FEEDBACK</span><h3 class="modal-title fs-4 fw-bold mt-1" id="reviewModalTitle">Share your experience</h3></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+                    <div class="modal-body pt-3"><form id="reviewForm">
+                        <label class="small fw-semibold mb-1" for="reviewName">Your name</label><input id="reviewName" name="name" class="form-control-glass mb-3" autocomplete="name" required>
+                        <label class="small fw-semibold mb-1" for="reviewRole">Company or role (optional)</label><input id="reviewRole" name="role" class="form-control-glass mb-3" placeholder="e.g. Founder, Acme Co.">
+                        <label class="small fw-semibold mb-1" for="reviewRating">Rating</label><select id="reviewRating" name="rating" class="form-control-glass mb-3"><option>5 stars</option><option>4 stars</option><option>3 stars</option><option>2 stars</option><option>1 star</option></select>
+                        <label class="small fw-semibold mb-1" for="reviewMessage">Your feedback</label><textarea id="reviewMessage" name="message" rows="4" class="form-control-glass mb-3" placeholder="What was it like working together?" required></textarea>
+                        <button type="submit" class="btn-dark-pill w-100 justify-content-center"><span>Send review on WhatsApp</span><i class="bi bi-whatsapp ms-2"></i></button>
+                    </form></div>
+                </div></div>
+            </div>
+
+            <!-- ==================================================================
+                 Footer
+                 ================================================================== -->
+            <footer class="site-footer">
+                <div class="footer-inner">
+                    <div class="footer-copy">
+                        &copy; 2026 Sajid Ali. All rights reserved. Built with precision and purpose.
+                    </div>
+                    <div class="footer-socials">
+                        <a href="https://github.com" target="_blank" class="footer-social-link" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="footer-social-link" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:sajid.ali.dev@outlook.com" class="footer-social-link" title="Email" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Core Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Project Data Engine & IndexedDB -->
+    <script src="assets/js/db.js"></script>
+    <script src="assets/js/projects-data.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

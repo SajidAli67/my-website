@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+    <defs>
+        <!-- Metallic Iridescent Fluid Gradient 1 -->
+        <linearGradient id="fluidGrad1" x1="10%" y1="10%" x2="90%" y2="90%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="20%" stop-color="#d8b4fe" />
+            <stop offset="45%" stop-color="#818cf8" />
+            <stop offset="70%" stop-color="#c084fc" />
+            <stop offset="100%" stop-color="#38bdf8" />
+        </linearGradient>
+
+        <linearGradient id="fluidGrad2" x1="80%" y1="20%" x2="20%" y2="80%">
+            <stop offset="0%" stop-color="#a855f7" />
+            <stop offset="35%" stop-color="#6366f1" />
+            <stop offset="65%" stop-color="#e0e7ff" />
+            <stop offset="100%" stop-color="#9333ea" />
+        </linearGradient>
+
+        <linearGradient id="fluidGrad3" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" stop-color="#c084fc" stop-opacity="0.9" />
+            <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95" />
+            <stop offset="100%" stop-color="#818cf8" stop-opacity="0.8" />
+        </linearGradient>
+
+        <!-- Drop Shadow and Lighting -->
+        <filter id="softShadow" x="-20%" y="-20%" width="150%" height="150%">
+            <feDropShadow dx="0" dy="25" stdDeviation="30" flood-color="rgba(147, 51, 234, 0.28)" />
+        </filter>
+        <filter id="smoothBlur" x="-10%" y="-10%" width="120%" height="120%">
+            <feGaussianBlur stdDeviation="3" />
+        </filter>
+    </defs>
+
+    <g filter="url(#softShadow)">
+        <!-- Back Torus Swirl Ribbon -->
+        <path d="M 120 280 C 70 230, 70 140, 150 100 C 240 60, 320 110, 330 190 C 340 270, 260 340, 180 330 C 130 325, 100 290, 120 280 Z" 
+              fill="url(#fluidGrad2)" opacity="0.85" />
+
+        <!-- Inner Organic Vortex Cavity -->
+        <path d="M 170 140 C 230 110, 290 150, 280 220 C 270 280, 210 290, 170 250 C 140 220, 130 160, 170 140 Z" 
+              fill="#581c87" opacity="0.3" filter="url(#smoothBlur)" />
+
+        <!-- Front Torus Ribbon Loop -->
+        <path d="M 110 210 C 100 130, 170 80, 240 95 C 310 110, 340 180, 310 250 C 280 320, 180 340, 130 290 C 90 250, 120 180, 190 170 C 260 160, 270 240, 220 260 C 180 275, 150 240, 170 210" 
+              fill="url(#fluidGrad1)" stroke="rgba(255,255,255,0.7)" stroke-width="2.5" />
+
+        <!-- Specular Highlight Crests -->
+        <path d="M 140 105 C 190 85, 250 95, 290 135 C 315 160, 325 200, 310 240" 
+              fill="none" stroke="url(#fluidGrad3)" stroke-width="6" stroke-linecap="round" filter="url(#smoothBlur)" />
+        <path d="M 145 105 C 190 88, 245 98, 285 135" 
+              fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+
+        <!-- Interior Glow Reflection -->
+        <ellipse cx="230" cy="210" rx="40" ry="25" fill="#ffffff" opacity="0.5" transform="rotate(-30 230 210)" />
+        <circle cx="210" cy="190" r="8" fill="#ffffff" opacity="0.8" />
+    </g>
+</svg>
