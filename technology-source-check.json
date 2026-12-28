@@ -1,0 +1,223 @@
+[
+  {
+    "id": "pro-marketing",
+    "url": "https://pro-marketing.surge.sh/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "applab",
+    "url": "https://applab.surge.sh/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "mighty-five",
+    "url": "https://www.mighty-five.com/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "pandacare",
+    "url": "https://pandacare.com.au/",
+    "http": "500",
+    "observedTechnologies": [],
+    "note": "Live page did not provide enough reliable indicators; edit the stack after confirmation."
+  },
+  {
+    "id": "nas-recovery",
+    "url": "https://nasrecoverycentre.com/",
+    "http": "403",
+    "observedTechnologies": [],
+    "note": "Live page did not provide enough reliable indicators; edit the stack after confirmation."
+  },
+  {
+    "id": "gicci",
+    "url": "https://gicci.surge.sh/login",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "thriftplan",
+    "url": "https://thriftplan.surge.sh/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "web-house",
+    "url": "https://web-houst-pro.surge.sh/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "smb-digitalzone",
+    "url": "https://smbdigitalzone.com/",
+    "http": "200",
+    "observedTechnologies": [],
+    "note": "Live page did not provide enough reliable indicators; edit the stack after confirmation."
+  },
+  {
+    "id": "asas-properties",
+    "url": "https://asasproperties.ae/",
+    "http": "403",
+    "observedTechnologies": [],
+    "note": "Live page did not provide enough reliable indicators; edit the stack after confirmation."
+  },
+  {
+    "id": "nama-women",
+    "url": "https://namawomen.ae/en",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "WordPress"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "table-beyond",
+    "url": "https://tableandbeyondshop.com/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "jQuery",
+      "WordPress"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "tiro2",
+    "url": "https://tiro2.stagingsites.uk/",
+    "http": "503",
+    "observedTechnologies": [],
+    "note": "Live page did not provide enough reliable indicators; edit the stack after confirmation."
+  },
+  {
+    "id": "camping",
+    "url": "https://campinglegjenda.com/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "wenjoy",
+    "url": "https://wenjoy.ae/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "laptopmarket",
+    "url": "https://laptopmarket.pk/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "alkhan",
+    "url": "https://alkhantransport.com/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  },
+  {
+    "id": "markaz-asia",
+    "url": "https://markazasia.com/",
+    "http": "503",
+    "observedTechnologies": [],
+    "note": "Live page did not provide enough reliable indicators; edit the stack after confirmation."
+  },
+  {
+    "id": "saqr",
+    "url": "https://saqr.laptopmarket.pk/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "Laravel",
+      "PHP",
+      "Vue 3"
+    ],
+    "note": "Public assets include the Vue 3 runtime (3.5.45); the response advertises a Laravel session cookie. Remaining implementation details are unconfirmed."
+  },
+  {
+    "id": "yachtfinds",
+    "url": "https://yachtfinds.com/",
+    "http": "200",
+    "observedTechnologies": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "note": "Publicly visible website technologies; confirm the complete development stack before publishing."
+  }
+]

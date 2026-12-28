@@ -1,0 +1,207 @@
+{
+  "technologies": {
+    "PHP": {
+      "logo": "assets/icons/php-original.svg"
+    },
+    "Laravel": {
+      "logo": "assets/icons/laravel-original.svg"
+    },
+    "CodeIgniter": {
+      "logo": "assets/icons/codeigniter-plain.svg"
+    },
+    "Python": {
+      "logo": "assets/icons/python-original.svg"
+    },
+    "Django": {
+      "logo": "assets/icons/django-plain.svg",
+      "contrast": true
+    },
+    "HTML5": {
+      "logo": "assets/icons/html5-original.svg"
+    },
+    "CSS3": {
+      "logo": "assets/icons/css3-original.svg"
+    },
+    "JavaScript": {
+      "logo": "assets/icons/javascript-original.svg"
+    },
+    "jQuery": {
+      "logo": "assets/icons/jquery-original.svg"
+    },
+    "Bootstrap": {
+      "logo": "assets/icons/bootstrap-original.svg"
+    },
+    "Vue 3": {
+      "logo": "assets/icons/vuejs-original.svg"
+    },
+    "MySQL": {
+      "logo": "assets/icons/mysql-original.svg"
+    },
+    "Git": {
+      "logo": "assets/icons/git-original.svg"
+    },
+    "GitHub": {
+      "logo": "assets/icons/github-original.svg",
+      "contrast": true
+    },
+    "Docker": {
+      "logo": "assets/icons/docker-original.svg"
+    },
+    "Postman": {
+      "logo": "assets/icons/postman-original.svg"
+    },
+    "Linux": {
+      "logo": "assets/icons/linux-original.svg"
+    },
+    "NumPy": {
+      "logo": "assets/icons/numpy-original.svg"
+    },
+    "Pandas": {
+      "logo": "assets/icons/pandas-original.svg",
+      "contrast": true
+    },
+    "Scikit-learn": {
+      "logo": "assets/icons/scikitlearn-original.svg"
+    },
+    "TensorFlow": {
+      "logo": "assets/icons/tensorflow-original.svg"
+    },
+    "PyTorch": {
+      "logo": "assets/icons/pytorch-original.svg"
+    },
+    "Jupyter": {
+      "logo": "assets/icons/jupyter-original.svg"
+    },
+    "Matplotlib": {
+      "logo": "assets/icons/matplotlib-original.svg"
+    },
+    "WordPress": {
+      "logo": "assets/icons/wordpress-original.svg",
+      "contrast": true
+    },
+    "REST APIs": {
+      "icon": "plug"
+    },
+    "Responsive UI": {
+      "icon": "monitor-smartphone"
+    },
+    "Database design": {
+      "icon": "database"
+    },
+    "Query optimization": {
+      "icon": "list-filter"
+    },
+    "CloudPanel": {
+      "icon": "cloud"
+    },
+    "CI/CD": {
+      "icon": "workflow"
+    },
+    "Machine Learning": {
+      "icon": "brain-circuit"
+    },
+    "RAG & AI integration": {
+      "icon": "sparkles"
+    },
+    "n8n": {
+      "icon": "workflow"
+    },
+    "AI API integration": {
+      "icon": "bot"
+    }
+  },
+  "groups": [
+    {
+      "name": "Backend Development",
+      "filter": "Backend",
+      "icon": "server",
+      "items": [
+        "PHP",
+        "Laravel",
+        "CodeIgniter",
+        "Python",
+        "Django",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Frontend Development",
+      "filter": "Frontend",
+      "icon": "layout-template",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Vue 3",
+        "jQuery",
+        "Bootstrap",
+        "Responsive UI"
+      ]
+    },
+    {
+      "name": "Databases",
+      "filter": "Database",
+      "icon": "database",
+      "items": [
+        "MySQL",
+        "Database design",
+        "Query optimization"
+      ]
+    },
+    {
+      "name": "Tools & Deployment",
+      "filter": "Tools",
+      "icon": "terminal",
+      "items": [
+        "Git",
+        "GitHub",
+        "Docker",
+        "Postman",
+        "Linux",
+        "CloudPanel",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Python & Machine Learning",
+      "filter": "Machine Learning",
+      "icon": "brain-circuit",
+      "note": "Learning & exploration",
+      "items": [
+        "Python",
+        "Machine Learning",
+        "NumPy",
+        "Pandas",
+        "Scikit-learn",
+        "TensorFlow",
+        "PyTorch",
+        "Jupyter",
+        "Matplotlib"
+      ]
+    },
+    {
+      "name": "AI & Automation",
+      "filter": "AI & Automation",
+      "icon": "sparkles",
+      "items": [
+        "RAG & AI integration",
+        "n8n",
+        "AI API integration"
+      ]
+    }
+  ],
+  "projectSkillFilters": [
+    "Laravel",
+    "PHP",
+    "HTML5",
+    "CSS3",
+    "Vue 3",
+    "JavaScript",
+    "Bootstrap",
+    "jQuery",
+    "WordPress",
+    "Python",
+    "Machine Learning",
+    "Docker"
+  ]
+}

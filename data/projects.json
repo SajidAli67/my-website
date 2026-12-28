@@ -1,0 +1,395 @@
+[
+  {
+    "id": "pro-marketing",
+    "position": 1,
+    "name": "Pro Marketing",
+    "url": "https://pro-marketing.surge.sh/",
+    "category": "Corporate Websites",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/Pro%20MarketingPro%20Marketing.png"]
+  },
+  {
+    "id": "applab",
+    "position": 2,
+    "name": "AppLab",
+    "url": "https://applab.surge.sh/",
+    "category": "Other Projects",
+    "description": "Landing page for a productivity app.",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/applab.jpg"]
+  },
+  {
+    "id": "mighty-five",
+    "position": 3,
+    "name": "Mighty Five",
+    "url": "https://www.mighty-five.com/",
+    "category": "Corporate Websites",
+    "description": "Digital marketing and call center services website.",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": [
+      "assets/images/mighty-five.jpg"
+    ]
+  },
+  {
+    "id": "pandacare",
+    "position": 4,
+    "name": "PandaCare",
+    "url": "https://pandacare.com.au/",
+    "category": "Healthcare",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [],
+    "stackNotes": "",
+    "challenges": "",
+    "screenshots": []
+  },
+  {
+    "id": "nas-recovery",
+    "position": 5,
+    "name": "NAS Recovery Centre",
+    "url": "https://nasrecoverycentre.com/",
+    "category": "Healthcare",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [],
+    "stackNotes": "",
+    "challenges": "",
+    "screenshots": ["assets/images/nasrecoverycentre.png"]
+  },
+  {
+    "id": "gicci",
+    "position": 6,
+    "name": "GICTORY / GICCI",
+    "url": "https://gicci.surge.sh/login",
+    "dashboard": "https://gicci.surge.sh/dashboard/dashboard.html",
+    "category": "Business Applications",
+    "description": "Entrepreneurship platform with login and business dashboard.",
+    "purpose": "Promote and facilitate entrepreneurship and business discovery.",
+    "features": [
+      "Login and registration entry points",
+      "Business profile dashboard and directory"
+    ],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": [
+      "assets/images/gicci.jpg",
+      "assets/images/gicci-dashboard.jpg"
+    ]
+  },
+  {
+    "id": "thriftplan",
+    "position": 7,
+    "name": "ThriftPlan",
+    "url": "https://thriftplan.surge.sh/",
+    "category": "Business Applications",
+    "description": "Website presenting private social security services in Saudi Arabia.",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/thriftplan.jpg"]
+  },
+  {
+    "id": "web-house",
+    "position": 8,
+    "name": "Web House Pro",
+    "url": "https://web-houst-pro.surge.sh/",
+    "category": "Corporate Websites",
+    "description": "Creative agency website.",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/web-house.jpg"]
+  },
+  {
+    "id": "smb-digitalzone",
+    "position": 9,
+    "name": "SMB DigitalZone",
+    "url": "https://smbdigitalzone.com/",
+    "category": "Corporate Websites",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [],
+    "stackNotes": "",
+    "challenges": "",
+    "screenshots": []
+  },
+  {
+    "id": "asas-properties",
+    "position": 10,
+    "name": "ASAS Properties",
+    "url": "https://asasproperties.ae/",
+    "category": "Corporate Websites",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [],
+    "stackNotes": "",
+    "challenges": "",
+    "screenshots": ["assets/images/ASAS%20Properties.png"]
+  },
+  {
+    "id": "nama-women",
+    "position": 11,
+    "name": "NAMA Women Advancement",
+    "url": "https://namawomen.ae/en",
+    "category": "Corporate Websites",
+    "description": "Website for women’s advancement and empowerment initiatives.",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "WordPress"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/nama-women.jpg"]
+  },
+  {
+    "id": "table-beyond",
+    "position": 12,
+    "name": "Table & Beyond",
+    "url": "https://tableandbeyondshop.com/",
+    "category": "E-commerce",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "jQuery",
+      "WordPress"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/tableandbeyondshop.png"]
+  },
+  {
+    "id": "tiro2",
+    "position": 13,
+    "name": "Tiro2",
+    "url": "https://tiro2.stagingsites.uk/",
+    "category": "Other Projects",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [],
+    "stackNotes": "",
+    "challenges": "",
+    "screenshots": []
+  },
+  {
+    "id": "camping",
+    "position": 14,
+    "name": "Camping Legjenda",
+    "url": "https://campinglegjenda.com/",
+    "category": "Booking and Transport",
+    "description": "Camping and accommodation website in Shkodër.",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/camping.jpg"]
+  },
+  {
+    "id": "wenjoy",
+    "position": 15,
+    "name": "Wenjoy",
+    "url": "https://wenjoy.ae/",
+    "category": "Booking and Transport",
+    "description": "Holiday homes and farmhouse rental website in the UAE.",
+    "purpose": "Help visitors discover holiday accommodation in the UAE.",
+    "features": [
+      "Property search by city and type",
+      "Check-in and check-out selection"
+    ],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/wenjoy.jpg"]
+  },
+  {
+    "id": "laptopmarket",
+    "position": 16,
+    "name": "LaptopMarket",
+    "url": "https://laptopmarket.pk/",
+    "category": "E-commerce",
+    "description": "Online store for laptops and accessories.",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/laptopmarket.jpg"]
+  },
+  {
+    "id": "alkhan",
+    "position": 17,
+    "name": "Alkhan Transport",
+    "url": "https://alkhantransport.com/",
+    "category": "Booking and Transport",
+    "description": "Transport services website for buses, pickups and vans in the UAE.",
+    "purpose": "Present UAE vehicle rental and transport services.",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/alkhan.jpg"]
+  },
+  {
+    "id": "markaz-asia",
+    "position": 18,
+    "name": "Markaz Asia",
+    "url": "https://markazasia.com/",
+    "category": "Corporate Websites",
+    "description": "",
+    "purpose": "",
+    "features": [],
+    "role": "",
+    "stack": [],
+    "stackNotes": "",
+    "challenges": "",
+    "screenshots": ["assets/images/markazasia.png"]
+  },
+  {
+    "id": "saqr",
+    "position": 19,
+    "name": "SAQR",
+    "url": "https://saqr.laptopmarket.pk/",
+    "category": "Booking and Transport",
+    "description": "Fleet operations sign-in interface.",
+    "purpose": "Provide a fleet operations sign-in entry point.",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "Laravel",
+      "PHP",
+      "Vue 3"
+    ],
+    "stackNotes": "Public assets include the Vue 3 runtime (3.5.45); the response advertises a Laravel session cookie. Remaining implementation details are unconfirmed.",
+    "challenges": "",
+    "screenshots": ["assets/images/saqr.jpg"]
+  },
+  {
+    "id": "yachtfinds",
+    "position": 20,
+    "name": "YachtFinds",
+    "url": "https://yachtfinds.com/",
+    "category": "Booking and Transport",
+    "description": "Website for buying and renting yachts and boats.",
+    "purpose": "Present yacht and boat listings to prospective buyers and renters.",
+    "features": [],
+    "role": "",
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "jQuery"
+    ],
+    "stackNotes": "Publicly visible website technologies; confirm the complete development stack before publishing.",
+    "challenges": "",
+    "screenshots": ["assets/images/yachtfinds.png"]
+  }
+]

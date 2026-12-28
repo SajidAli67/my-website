@@ -1,0 +1,161 @@
+[
+  {
+    "id": "pandacare",
+    "url": "https://pandacare.com.au/",
+    "status": "unavailable",
+    "http": 500
+  },
+  {
+    "id": "mighty-five",
+    "url": "https://www.mighty-five.com/",
+    "status": "captured",
+    "http": 200,
+    "title": "Mighty Five | Digital Marketing & 24/7 Call Center Support",
+    "final_url": "https://www.mighty-five.com/"
+  },
+  {
+    "id": "nas-recovery",
+    "url": "https://nasrecoverycentre.com/",
+    "status": "unavailable",
+    "http": 403
+  },
+  {
+    "id": "applab",
+    "url": "https://applab.surge.sh/",
+    "status": "captured",
+    "http": 200,
+    "title": "AppLab!",
+    "final_url": "https://applab.surge.sh/"
+  },
+  {
+    "id": "gicci",
+    "url": "https://gicci.surge.sh/login",
+    "status": "captured",
+    "http": 200,
+    "title": "GICTORY !",
+    "final_url": "https://gicci.surge.sh/login"
+  },
+  {
+    "id": "web-house",
+    "url": "https://web-houst-pro.surge.sh/",
+    "status": "captured",
+    "http": 200,
+    "title": "Web House",
+    "final_url": "https://web-houst-pro.surge.sh/"
+  },
+  {
+    "id": "thriftplan",
+    "url": "https://thriftplan.surge.sh/",
+    "status": "captured",
+    "http": 200,
+    "title": "ThriftPlan",
+    "final_url": "https://thriftplan.surge.sh/"
+  },
+  {
+    "id": "pro-marketing",
+    "url": "https://pro-marketing.surge.sh/",
+    "status": "placeholder",
+    "http": 200,
+    "title": "Marketing !",
+    "final_url": "http://pro-marketing.surge.sh/",
+    "note": "Blank or verification screen; valid screenshot could not be captured."
+  },
+  {
+    "id": "asas-properties",
+    "url": "https://asasproperties.ae/",
+    "status": "unavailable",
+    "http": 403
+  },
+  {
+    "id": "table-beyond",
+    "url": "https://tableandbeyondshop.com/",
+    "status": "unavailable",
+    "http": 502
+  },
+  {
+    "id": "tiro2",
+    "url": "https://tiro2.stagingsites.uk/",
+    "status": "unavailable",
+    "http": 503
+  },
+  {
+    "id": "smb-digitalzone",
+    "url": "https://smbdigitalzone.com/",
+    "status": "needs review",
+    "http": 200,
+    "title": "",
+    "final_url": "https://smbdigitalzone.com/lander"
+  },
+  {
+    "id": "nama-women",
+    "url": "https://namawomen.ae/en",
+    "status": "captured",
+    "http": 200,
+    "title": "Home - NAMA Women Advancement",
+    "final_url": "https://namawomen.ae/en/"
+  },
+  {
+    "id": "laptopmarket",
+    "url": "https://laptopmarket.pk/",
+    "status": "captured",
+    "http": 200,
+    "title": "LaptopMarket.pk \u2013 Buy Laptops & Accessories Online in Pakistan",
+    "final_url": "https://laptopmarket.pk/"
+  },
+  {
+    "id": "camping",
+    "url": "https://campinglegjenda.com/",
+    "status": "captured",
+    "http": 200,
+    "title": "Camping Legjenda, Shkod\u00ebr | Camping, rooms and chalets beneath Rozafa Castle",
+    "final_url": "https://campinglegjenda.com/"
+  },
+  {
+    "id": "wenjoy",
+    "url": "https://wenjoy.ae/",
+    "status": "captured",
+    "http": 200,
+    "title": "Farmhouses and Holiday Homes for Rent in UAE | Wenjoy",
+    "final_url": "https://wenjoy.ae/"
+  },
+  {
+    "id": "markaz-asia",
+    "url": "https://markazasia.com/",
+    "status": "unavailable",
+    "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://markazasia.com/"
+  },
+  {
+    "id": "yachtfinds",
+    "url": "https://yachtfinds.com/",
+    "status": "placeholder",
+    "http": 200,
+    "title": "One moment, please...",
+    "final_url": "https://yachtfinds.com/",
+    "note": "Blank or verification screen; valid screenshot could not be captured."
+  },
+  {
+    "id": "saqr",
+    "url": "https://saqr.laptopmarket.pk/",
+    "status": "captured",
+    "http": 200,
+    "title": "Alkhan Transport",
+    "final_url": "https://saqr.laptopmarket.pk/"
+  },
+  {
+    "id": "alkhan",
+    "url": "https://alkhantransport.com/",
+    "status": "captured",
+    "http": 200,
+    "title": "Bus, Pickup & Van Rental Services in Dubai, Abu Dhabi, Sharjah UAE",
+    "final_url": "https://alkhantransport.com/",
+    "note": "Recaptured after waiting for the loading overlay."
+  },
+  {
+    "id": "gicci-dashboard",
+    "url": "https://gicci.surge.sh/dashboard/dashboard.html",
+    "status": "captured",
+    "http": 200,
+    "title": "GICTORY !",
+    "final_url": "https://gicci.surge.sh/dashboard/dashboard.html"
+  }
+]
